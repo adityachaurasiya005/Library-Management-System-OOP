@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📚 Library Management System (OOP)
 
 An Object-Oriented Library Management System built using Python. This project demonstrates the core concepts of Object-Oriented Programming (OOP) by modeling a real-world library with Books, Users, and a Library.
